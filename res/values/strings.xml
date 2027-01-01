@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Numpad</string>
+    <string name="accessibility_service_label">TV Numpad Control</string>
+    <string name="accessibility_service_description">Maps an external USB wireless numpad to media controls for DMM TV and YouTube TV.</string>
+    <string name="notification_listener_label">TV Numpad Media Listener</string>
+</resources>
