@@ -34,8 +34,10 @@
 ## 動作確認環境
 
 - Google TV Streamer、Android 14（API 34）
-- エレコム TK-TDM017BK（2.4GHz USBレシーバー）
+- エレコム TK-TDM017BK（2.4GHz USBレシーバー）：[Amazon.co.jp](https://link.amazon/B03KFvwgl) **（広告・アフィリエイトリンク）**
 - DMM TV 2.62.0、YouTube（Android TV版）8.03.302
+
+> Amazonのアソシエイトとして、音質派は適格販売により収入を得ています。
 
 Android 13（API 33）以降が必要です。YouTubeの速度変更は、1920x1080のスクリーンショットに合わせて調整しています。
 

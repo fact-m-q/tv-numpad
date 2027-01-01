@@ -34,8 +34,10 @@ To change the layout, edit `dispatchKeyCode()` in [TvNumpadAccessibilityService.
 ## Tested with
 
 - Google TV Streamer, Android 14 (API 34)
-- ELECOM TK-TDM017BK (2.4 GHz USB receiver)
+- ELECOM TK-TDM017BK (2.4 GHz USB receiver): [Amazon.co.jp](https://link.amazon/B03KFvwgl) **(ad / affiliate link)**
 - DMM TV 2.62.0, YouTube for Android TV 8.03.302
+
+> As an Amazon Associate, 音質派 earns from qualifying purchases.
 
 Android 13 (API 33) or later is required. YouTube speed control was calibrated on 1920x1080 screenshots.
 
